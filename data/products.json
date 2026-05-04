@@ -1,0 +1,261 @@
+{
+  "products": [
+    {
+      "product_id": "P001",
+      "name_en": "Wireless Bluetooth Earbuds Pro",
+      "name_zh": "无线蓝牙耳机 Pro",
+      "name_ja": "ワイヤレスBluetoothイヤホン Pro",
+      "name_ko": "무선 블루투스 이어폰 Pro",
+      "name_es": "Auriculares Bluetooth Inalámbricos Pro",
+      "name_fr": "Écouteurs Bluetooth Sans Fil Pro",
+      "category": "Electronics",
+      "subcategory": "Audio",
+      "price": 49.99,
+      "currency": "USD",
+      "stock": 1500,
+      "warehouse": "US-WH-01",
+      "weight_kg": 0.05,
+      "description_en": "Premium wireless earbuds with active noise cancellation, 30-hour battery life, and IPX5 water resistance.",
+      "description_zh": "高端无线蓝牙耳机，支持主动降噪，30小时续航，IPX5防水。",
+      "images": ["earbuds_pro_1.jpg", "earbuds_pro_2.jpg"],
+      "specifications": {
+        "bluetooth": "5.3",
+        "battery": "30 hours (with case)",
+        "noise_cancellation": "Active (ANC)",
+        "water_resistance": "IPX5",
+        "driver_size": "12mm",
+        "charging": "USB-C, Wireless Qi"
+      },
+      "shipping_policy": {
+        "free_shipping": true,
+        "min_order_amount": 30.0,
+        "estimated_days": {
+          "US": "3-5",
+          "EU": "7-12",
+          "Asia": "10-15",
+          "Other": "15-25"
+        }
+      },
+      "return_policy": {
+        "return_window_days": 30,
+        "restocking_fee": 0.0,
+        "conditions": ["Unused", "Original packaging", "No physical damage"]
+      },
+      "warranty": {
+        "period_months": 12,
+        "coverage": "Manufacturing defects",
+        "exclusions": ["Water damage beyond IPX5", "Physical abuse", "Unauthorized repairs"]
+      },
+      "tags": ["bestseller", "new_arrival", "tech_gadget"],
+      "rating": 4.6,
+      "review_count": 2340,
+      "created_at": "2025-01-15T08:00:00Z",
+      "updated_at": "2025-04-20T10:30:00Z"
+    },
+    {
+      "product_id": "P002",
+      "name_en": "Smart Home LED Strip Light",
+      "name_zh": "智能家居LED灯带",
+      "name_ja": "スマートホームLEDテープライト",
+      "name_ko": "스마트홈 LED 스트립 조명",
+      "name_es": "Tira LED Inteligente para el Hogar",
+      "name_fr": "Bande LED Connectée Maison Intelligente",
+      "category": "Home & Garden",
+      "subcategory": "Smart Home",
+      "price": 24.99,
+      "currency": "USD",
+      "stock": 3200,
+      "warehouse": "CN-WH-02",
+      "weight_kg": 0.15,
+      "description_en": "RGB WiFi smart LED strip, 16 million colors, voice control compatible with Alexa & Google Home.",
+      "description_zh": "RGB WiFi智能LED灯带，1600万色，支持Alexa和Google Home语音控制。",
+      "images": ["led_strip_1.jpg", "led_strip_2.jpg"],
+      "specifications": {
+        "length": "5 meters",
+        "led_count": 150,
+        "colors": "16 million RGB",
+        "control": "WiFi + App + Voice",
+        "compatibility": "Alexa, Google Home, SmartThings",
+        "power": "12V DC, 2A"
+      },
+      "shipping_policy": {
+        "free_shipping": true,
+        "min_order_amount": 20.0,
+        "estimated_days": {
+          "US": "5-8",
+          "EU": "10-15",
+          "Asia": "7-10",
+          "Other": "15-25"
+        }
+      },
+      "return_policy": {
+        "return_window_days": 15,
+        "restocking_fee": 5.0,
+        "conditions": ["Unused", "Original packaging"]
+      },
+      "warranty": {
+        "period_months": 6,
+        "coverage": "Manufacturing defects",
+        "exclusions": ["Physical damage", "Water exposure", "Voltage surge"]
+      },
+      "tags": ["smart_home", "bestseller", "decoration"],
+      "rating": 4.3,
+      "review_count": 1856,
+      "created_at": "2025-02-01T08:00:00Z",
+      "updated_at": "2025-04-18T14:20:00Z"
+    },
+    {
+      "product_id": "P003",
+      "name_en": "Portable Power Bank 20000mAh",
+      "name_zh": "便携式移动电源 20000mAh",
+      "name_ja": "ポータブルモバイルバッテリー 20000mAh",
+      "name_ko": "포터블 보조배터리 20000mAh",
+      "name_es": "Batería Externa Portátil 20000mAh",
+      "name_fr": "Batterie Externe Portable 20000mAh",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "price": 35.99,
+      "currency": "USD",
+      "stock": 800,
+      "warehouse": "US-WH-01",
+      "weight_kg": 0.35,
+      "description_en": "Ultra-slim 20000mAh power bank with 65W fast charging, PD 3.0, and dual USB-C ports.",
+      "description_zh": "超薄20000mAh移动电源，支持65W快充，PD 3.0协议，双USB-C接口。",
+      "images": ["powerbank_1.jpg", "powerbank_2.jpg"],
+      "specifications": {
+        "capacity": "20000mAh",
+        "output": "65W max",
+        "ports": "2x USB-C, 1x USB-A",
+        "fast_charging": "PD 3.0, QC 4.0",
+        "dimensions": "150 x 70 x 15 mm",
+        "weight": "350g"
+      },
+      "shipping_policy": {
+        "free_shipping": true,
+        "min_order_amount": 25.0,
+        "estimated_days": {
+          "US": "3-5",
+          "EU": "7-12",
+          "Asia": "8-12",
+          "Other": "12-20"
+        }
+      },
+      "return_policy": {
+        "return_window_days": 30,
+        "restocking_fee": 0.0,
+        "conditions": ["Unused within 7 days", "Defective within warranty"]
+      },
+      "warranty": {
+        "period_months": 18,
+        "coverage": "Manufacturing defects, battery degradation below 80%",
+        "exclusions": ["Physical damage", "Water damage", "Unauthorized disassembly"]
+      },
+      "tags": ["fast_charging", "travel_essential", "bestseller"],
+      "rating": 4.7,
+      "review_count": 3120,
+      "created_at": "2024-11-20T08:00:00Z",
+      "updated_at": "2025-04-22T09:15:00Z"
+    },
+    {
+      "product_id": "P004",
+      "name_en": "Bamboo Wireless Charging Pad",
+      "name_zh": "竹木无线充电板",
+      "name_ja": "竹製ワイヤレス充電パッド",
+      "name_ko": "대나무 무선 충전 패드",
+      "name_es": "Base de Carga Inalámbrica de Bambú",
+      "name_fr": "Chargeur Sans Fil en Bambou",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "price": 19.99,
+      "currency": "USD",
+      "stock": 5000,
+      "warehouse": "CN-WH-02",
+      "weight_kg": 0.12,
+      "description_en": "Eco-friendly bamboo wireless charger with 15W fast charging, LED indicator, and anti-slip design.",
+      "description_zh": "环保竹木无线充电器，支持15W快充，LED指示灯，防滑设计。",
+      "images": ["charger_1.jpg", "charger_2.jpg"],
+      "specifications": {
+        "max_power": "15W",
+        "compatibility": "Qi-enabled devices",
+        "material": "Natural bamboo + ABS",
+        "features": ["LED indicator", "Anti-slip pad", "Overheat protection", "Foreign object detection"]
+      },
+      "shipping_policy": {
+        "free_shipping": true,
+        "min_order_amount": 15.0,
+        "estimated_days": {
+          "US": "5-8",
+          "EU": "10-15",
+          "Asia": "7-10",
+          "Other": "15-20"
+        }
+      },
+      "return_policy": {
+        "return_window_days": 15,
+        "restocking_fee": 3.0,
+        "conditions": ["Unused", "Original packaging"]
+      },
+      "warranty": {
+        "period_months": 12,
+        "coverage": "Manufacturing defects",
+        "exclusions": ["Physical damage", "Water damage"]
+      },
+      "tags": ["eco_friendly", "wireless_charging", "gift_idea"],
+      "rating": 4.4,
+      "review_count": 980,
+      "created_at": "2025-03-01T08:00:00Z",
+      "updated_at": "2025-04-19T16:45:00Z"
+    },
+    {
+      "product_id": "P005",
+      "name_en": "Yoga Mat Premium Non-Slip",
+      "name_zh": "高级防滑瑜伽垫",
+      "name_ja": "プレミアム滑り止めヨガマット",
+      "name_ko": "프리미엄 논슬립 요가 매트",
+      "name_es": "Esterilla de Yoga Premium Antideslizante",
+      "name_fr": "Tapis de Yoga Premium Antidérapant",
+      "category": "Sports & Outdoors",
+      "subcategory": "Fitness",
+      "price": 29.99,
+      "currency": "USD",
+      "stock": 2100,
+      "warehouse": "US-WH-01",
+      "weight_kg": 1.2,
+      "description_en": "Extra thick 6mm yoga mat with alignment lines, non-slip texture, and carrying strap included.",
+      "description_zh": "加厚6mm瑜伽垫，带对齐线，防滑纹理，附赠收纳背带。",
+      "images": ["yoga_mat_1.jpg", "yoga_mat_2.jpg"],
+      "specifications": {
+        "thickness": "6mm",
+        "material": "TPE (Eco-friendly)",
+        "dimensions": "183 x 61 cm",
+        "features": ["Alignment lines", "Non-slip texture", "Carrying strap", "Moisture resistant"],
+        "weight": "1.2kg"
+      },
+      "shipping_policy": {
+        "free_shipping": true,
+        "min_order_amount": 25.0,
+        "estimated_days": {
+          "US": "3-7",
+          "EU": "10-15",
+          "Asia": "12-18",
+          "Other": "15-25"
+        }
+      },
+      "return_policy": {
+        "return_window_days": 30,
+        "restocking_fee": 0.0,
+        "conditions": ["Unused", "Original packaging"]
+      },
+      "warranty": {
+        "period_months": 12,
+        "coverage": "Manufacturing defects",
+        "exclusions": ["Normal wear and tear", "Improper use"]
+      },
+      "tags": ["fitness", "eco_friendly", "bestseller"],
+      "rating": 4.5,
+      "review_count": 1567,
+      "created_at": "2025-01-10T08:00:00Z",
+      "updated_at": "2025-04-21T11:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-20250420-001",
+      "customer_id": "C001",
+      "customer_name": "田中太郎",
+      "customer_email": "tanaka@example.co.jp",
+      "items": [
+        {
+          "product_id": "P001",
+          "product_name": "Wireless Bluetooth Earbuds Pro",
+          "quantity": 2,
+          "unit_price": 49.99,
+          "subtotal": 99.98
+        }
+      ],
+      "subtotal": 99.98,
+      "shipping_fee": 0.00,
+      "tax": 10.00,
+      "discount": 5.00,
+      "total_amount": 104.98,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "田中太郎",
+        "line1": "東京都渋谷区神南1-23-10",
+        "line2": "渋谷ビル302",
+        "city": "Tokyo",
+        "state": "Tokyo",
+        "postal_code": "150-0041",
+        "country": "JP",
+        "phone": "+81-90-1234-5678"
+      },
+      "status": "shipped",
+      "payment_status": "paid",
+      "payment_method": "credit_card",
+      "shipping_method": "express",
+      "tracking_number": "JP-EXP-20250420-12345",
+      "created_at": "2025-04-20T08:30:00Z",
+      "updated_at": "2025-04-22T10:00:00Z",
+      "estimated_delivery": "2025-04-25T00:00:00Z"
+    },
+    {
+      "order_id": "ORD-20250418-002",
+      "customer_id": "C002",
+      "customer_name": "Maria Garcia",
+      "customer_email": "maria.garcia@email.es",
+      "items": [
+        {
+          "product_id": "P002",
+          "product_name": "Smart Home LED Strip Light",
+          "quantity": 3,
+          "unit_price": 24.99,
+          "subtotal": 74.97
+        },
+        {
+          "product_id": "P004",
+          "product_name": "Bamboo Wireless Charging Pad",
+          "quantity": 1,
+          "unit_price": 19.99,
+          "subtotal": 19.99
+        }
+      ],
+      "subtotal": 94.96,
+      "shipping_fee": 0.00,
+      "tax": 9.50,
+      "discount": 0.00,
+      "total_amount": 104.46,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "Maria Garcia",
+        "line1": "Calle de Alcalá 45, Piso 3",
+        "line2": "",
+        "city": "Madrid",
+        "state": "Madrid",
+        "postal_code": "28014",
+        "country": "ES",
+        "phone": "+34-612-345-678"
+      },
+      "status": "delivered",
+      "payment_status": "paid",
+      "payment_method": "paypal",
+      "shipping_method": "standard",
+      "tracking_number": "ES-STD-20250418-67890",
+      "created_at": "2025-04-18T14:20:00Z",
+      "updated_at": "2025-04-25T09:00:00Z",
+      "estimated_delivery": "2025-04-28T00:00:00Z"
+    },
+    {
+      "order_id": "ORD-20250422-003",
+      "customer_id": "C003",
+      "customer_name": "김민수",
+      "customer_email": "kim.minsu@email.kr",
+      "items": [
+        {
+          "product_id": "P003",
+          "product_name": "Portable Power Bank 20000mAh",
+          "quantity": 1,
+          "unit_price": 35.99,
+          "subtotal": 35.99
+        },
+        {
+          "product_id": "P001",
+          "product_name": "Wireless Bluetooth Earbuds Pro",
+          "quantity": 1,
+          "unit_price": 49.99,
+          "subtotal": 49.99
+        },
+        {
+          "product_id": "P005",
+          "product_name": "Yoga Mat Premium Non-Slip",
+          "quantity": 2,
+          "unit_price": 29.99,
+          "subtotal": 59.98
+        }
+      ],
+      "subtotal": 145.96,
+      "shipping_fee": 0.00,
+      "tax": 14.60,
+      "discount": 10.00,
+      "total_amount": 150.56,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "김민수",
+        "line1": "서울특별시 강남구 테헤란로 152",
+        "line2": "7층 701호",
+        "city": "Seoul",
+        "state": "Seoul",
+        "postal_code": "06236",
+        "country": "KR",
+        "phone": "+82-10-9876-5432"
+      },
+      "status": "processing",
+      "payment_status": "paid",
+      "payment_method": "credit_card",
+      "shipping_method": "express",
+      "tracking_number": null,
+      "created_at": "2025-04-22T16:45:00Z",
+      "updated_at": "2025-04-22T16:45:00Z",
+      "estimated_delivery": "2025-04-28T00:00:00Z"
+    },
+    {
+      "order_id": "ORD-20250419-004",
+      "customer_id": "C004",
+      "customer_name": "John Smith",
+      "customer_email": "john.smith@email.com",
+      "items": [
+        {
+          "product_id": "P003",
+          "product_name": "Portable Power Bank 20000mAh",
+          "quantity": 1,
+          "unit_price": 35.99,
+          "subtotal": 35.99
+        }
+      ],
+      "subtotal": 35.99,
+      "shipping_fee": 0.00,
+      "tax": 3.60,
+      "discount": 0.00,
+      "total_amount": 39.59,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "John Smith",
+        "line1": "123 Broadway, Apt 4B",
+        "line2": "",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10001",
+        "country": "US",
+        "phone": "+1-555-0123-4567"
+      },
+      "status": "shipped",
+      "payment_status": "paid",
+      "payment_method": "credit_card",
+      "shipping_method": "standard",
+      "tracking_number": "US-STD-20250419-11111",
+      "created_at": "2025-04-19T10:15:00Z",
+      "updated_at": "2025-04-21T08:00:00Z",
+      "estimated_delivery": "2025-04-24T00:00:00Z"
+    },
+    {
+      "order_id": "ORD-20250415-005",
+      "customer_id": "C005",
+      "customer_name": "Pierre Dupont",
+      "customer_email": "pierre.dupont@email.fr",
+      "items": [
+        {
+          "product_id": "P001",
+          "product_name": "Wireless Bluetooth Earbuds Pro",
+          "quantity": 1,
+          "unit_price": 49.99,
+          "subtotal": 49.99
+        },
+        {
+          "product_id": "P004",
+          "product_name": "Bamboo Wireless Charging Pad",
+          "quantity": 2,
+          "unit_price": 19.99,
+          "subtotal": 39.98
+        }
+      ],
+      "subtotal": 89.97,
+      "shipping_fee": 5.00,
+      "tax": 9.50,
+      "discount": 0.00,
+      "total_amount": 104.47,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "Pierre Dupont",
+        "line1": "15 Rue de Rivoli",
+        "line2": "Apartment 2B",
+        "city": "Paris",
+        "state": "Île-de-France",
+        "postal_code": "75001",
+        "country": "FR",
+        "phone": "+33-6-12-34-56-78"
+      },
+      "status": "cancelled",
+      "payment_status": "refunded",
+      "payment_method": "credit_card",
+      "shipping_method": "standard",
+      "tracking_number": null,
+      "cancellation_reason": "customer_request",
+      "created_at": "2025-04-15T09:30:00Z",
+      "updated_at": "2025-04-16T11:00:00Z",
+      "estimated_delivery": null
+    },
+    {
+      "order_id": "ORD-20250422-006",
+      "customer_id": "C006",
+      "customer_name": "王小红",
+      "customer_email": "wangxiaohong@email.cn",
+      "items": [
+        {
+          "product_id": "P002",
+          "product_name": "Smart Home LED Strip Light",
+          "quantity": 5,
+          "unit_price": 24.99,
+          "subtotal": 124.95
+        },
+        {
+          "product_id": "P005",
+          "product_name": "Yoga Mat Premium Non-Slip",
+          "quantity": 1,
+          "unit_price": 29.99,
+          "subtotal": 29.99
+        }
+      ],
+      "subtotal": 154.94,
+      "shipping_fee": 0.00,
+      "tax": 15.49,
+      "discount": 15.00,
+      "total_amount": 155.43,
+      "currency": "USD",
+      "shipping_address": {
+        "name": "王小红",
+        "line1": "北京市朝阳区建国路88号",
+        "line2": "SOHO现代城A座1205",
+        "city": "Beijing",
+        "state": "Beijing",
+        "postal_code": "100022",
+        "country": "CN",
+        "phone": "+86-138-0013-8000"
+      },
+      "status": "pending",
+      "payment_status": "pending",
+      "payment_method": null,
+      "shipping_method": "express",
+      "tracking_number": null,
+      "created_at": "2025-04-22T20:00:00Z",
+      "updated_at": "2025-04-22T20:00:00Z",
+      "estimated_delivery": "2025-04-27T00:00:00Z"
+    }
+  ]
+}

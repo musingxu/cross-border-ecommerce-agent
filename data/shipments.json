@@ -1,0 +1,189 @@
+{
+  "shipments": [
+    {
+      "shipment_id": "SHP-001",
+      "order_id": "ORD-20250420-001",
+      "tracking_number": "JP-EXP-20250420-12345",
+      "carrier": "DHL Express",
+      "carrier_code": "DHL",
+      "origin": {
+        "warehouse": "US-WH-01",
+        "city": "Los Angeles",
+        "country": "US"
+      },
+      "destination": {
+        "city": "Tokyo",
+        "country": "JP",
+        "address": "東京都渋谷区神南1-23-10"
+      },
+      "status": "in_transit",
+      "estimated_delivery": "2025-04-25T00:00:00Z",
+      "actual_delivery": null,
+      "weight_kg": 0.12,
+      "dimensions": {
+        "length_cm": 20,
+        "width_cm": 15,
+        "height_cm": 5
+      },
+      "tracking_events": [
+        {
+          "timestamp": "2025-04-20T10:00:00Z",
+          "status": "picked_up",
+          "location": "Los Angeles, US",
+          "description": "Package picked up from warehouse"
+        },
+        {
+          "timestamp": "2025-04-20T18:00:00Z",
+          "status": "in_transit",
+          "location": "Los Angeles International Airport, US",
+          "description": "Package departed from origin facility"
+        },
+        {
+          "timestamp": "2025-04-21T12:00:00Z",
+          "status": "in_transit",
+          "location": "In transit - International",
+          "description": "Package in transit to destination country"
+        },
+        {
+          "timestamp": "2025-04-22T06:00:00Z",
+          "status": "customs_clearance",
+          "location": "Narita Airport, Tokyo, JP",
+          "description": "Package arrived at destination country, customs clearance in progress"
+        }
+      ],
+      "anomalies": [],
+      "created_at": "2025-04-20T10:00:00Z",
+      "updated_at": "2025-04-22T06:00:00Z"
+    },
+    {
+      "shipment_id": "SHP-002",
+      "order_id": "ORD-20250418-002",
+      "tracking_number": "ES-STD-20250418-67890",
+      "carrier": "Correos Express",
+      "carrier_code": "CORREOS",
+      "origin": {
+        "warehouse": "CN-WH-02",
+        "city": "Shenzhen",
+        "country": "CN"
+      },
+      "destination": {
+        "city": "Madrid",
+        "country": "ES",
+        "address": "Calle de Alcalá 45, Piso 3"
+      },
+      "status": "delivered",
+      "estimated_delivery": "2025-04-28T00:00:00Z",
+      "actual_delivery": "2025-04-25T14:30:00Z",
+      "weight_kg": 0.50,
+      "dimensions": {
+        "length_cm": 30,
+        "width_cm": 20,
+        "height_cm": 10
+      },
+      "tracking_events": [
+        {
+          "timestamp": "2025-04-19T02:00:00Z",
+          "status": "picked_up",
+          "location": "Shenzhen, CN",
+          "description": "Package picked up from warehouse"
+        },
+        {
+          "timestamp": "2025-04-19T12:00:00Z",
+          "status": "in_transit",
+          "location": "Shenzhen Bao'an Airport, CN",
+          "description": "Package departed from origin facility"
+        },
+        {
+          "timestamp": "2025-04-21T08:00:00Z",
+          "status": "in_transit",
+          "location": "In transit - International",
+          "description": "Package in transit"
+        },
+        {
+          "timestamp": "2025-04-23T10:00:00Z",
+          "status": "customs_clearance",
+          "location": "Barcelona Airport, ES",
+          "description": "Customs clearance completed"
+        },
+        {
+          "timestamp": "2025-04-24T08:00:00Z",
+          "status": "out_for_delivery",
+          "location": "Madrid, ES",
+          "description": "Package out for delivery"
+        },
+        {
+          "timestamp": "2025-04-25T14:30:00Z",
+          "status": "delivered",
+          "location": "Madrid, ES",
+          "description": "Package delivered - signed by M. Garcia"
+        }
+      ],
+      "anomalies": [],
+      "created_at": "2025-04-19T02:00:00Z",
+      "updated_at": "2025-04-25T14:30:00Z"
+    },
+    {
+      "shipment_id": "SHP-003",
+      "order_id": "ORD-20250419-004",
+      "tracking_number": "US-STD-20250419-11111",
+      "carrier": "USPS",
+      "carrier_code": "USPS",
+      "origin": {
+        "warehouse": "US-WH-01",
+        "city": "Los Angeles",
+        "country": "US"
+      },
+      "destination": {
+        "city": "New York",
+        "country": "US",
+        "address": "123 Broadway, Apt 4B"
+      },
+      "status": "out_for_delivery",
+      "estimated_delivery": "2025-04-24T00:00:00Z",
+      "actual_delivery": null,
+      "weight_kg": 0.38,
+      "dimensions": {
+        "length_cm": 18,
+        "width_cm": 10,
+        "height_cm": 8
+      },
+      "tracking_events": [
+        {
+          "timestamp": "2025-04-19T14:00:00Z",
+          "status": "picked_up",
+          "location": "Los Angeles, US",
+          "description": "Package picked up from warehouse"
+        },
+        {
+          "timestamp": "2025-04-20T06:00:00Z",
+          "status": "in_transit",
+          "location": "Los Angeles Sorting Center, US",
+          "description": "Package in transit"
+        },
+        {
+          "timestamp": "2025-04-21T18:00:00Z",
+          "status": "in_transit",
+          "location": "Chicago Distribution Center, US",
+          "description": "Package arrived at distribution center"
+        },
+        {
+          "timestamp": "2025-04-23T08:00:00Z",
+          "status": "out_for_delivery",
+          "location": "New York, US",
+          "description": "Package out for delivery"
+        }
+      ],
+      "anomalies": [
+        {
+          "type": "delay",
+          "detected_at": "2025-04-22T10:00:00Z",
+          "description": "Delivery delayed by 1 day due to weather conditions in Chicago",
+          "severity": "low",
+          "resolved": true
+        }
+      ],
+      "created_at": "2025-04-19T14:00:00Z",
+      "updated_at": "2025-04-23T08:00:00Z"
+    }
+  ]
+}

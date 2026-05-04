@@ -1,0 +1,72 @@
+{
+  "sales_analytics": {
+    "period": "2025-04",
+    "summary": {
+      "total_revenue": 128456.78,
+      "total_orders": 1247,
+      "average_order_value": 103.01,
+      "conversion_rate": 3.2,
+      "return_rate": 4.8,
+      "customer_satisfaction": 4.5
+    },
+    "by_region": [
+      {"region": "North America", "revenue": 45230.50, "orders": 438, "growth": 12.5},
+      {"region": "Europe", "revenue": 38120.30, "orders": 370, "growth": 8.3},
+      {"region": "East Asia", "revenue": 28900.00, "orders": 280, "growth": 15.2},
+      {"region": "Southeast Asia", "revenue": 9560.98, "orders": 93, "growth": 22.1},
+      {"region": "Other", "revenue": 6645.00, "orders": 66, "growth": 5.7}
+    ],
+    "by_product": [
+      {"product_id": "P001", "name": "Wireless Bluetooth Earbuds Pro", "revenue": 35680.00, "units_sold": 714, "growth": 18.5},
+      {"product_id": "P003", "name": "Portable Power Bank 20000mAh", "revenue": 28800.00, "units_sold": 800, "growth": 10.2},
+      {"product_id": "P005", "name": "Yoga Mat Premium Non-Slip", "revenue": 22490.00, "units_sold": 750, "growth": 25.3},
+      {"product_id": "P002", "name": "Smart Home LED Strip Light", "revenue": 21240.00, "units_sold": 850, "growth": 6.8},
+      {"product_id": "P004", "name": "Bamboo Wireless Charging Pad", "revenue": 20246.78, "units_sold": 1013, "growth": -2.1}
+    ],
+    "daily_trend": [
+      {"date": "2025-04-01", "revenue": 3890.50, "orders": 38},
+      {"date": "2025-04-02", "revenue": 4120.00, "orders": 40},
+      {"date": "2025-04-03", "revenue": 3680.30, "orders": 36},
+      {"date": "2025-04-04", "revenue": 4560.00, "orders": 44},
+      {"date": "2025-04-05", "revenue": 5230.00, "orders": 51},
+      {"date": "2025-04-06", "revenue": 4890.00, "orders": 47},
+      {"date": "2025-04-07", "revenue": 3950.00, "orders": 38},
+      {"date": "2025-04-08", "revenue": 4100.00, "orders": 40},
+      {"date": "2025-04-09", "revenue": 4350.00, "orders": 42},
+      {"date": "2025-04-10", "revenue": 4680.00, "orders": 45},
+      {"date": "2025-04-11", "revenue": 5120.00, "orders": 50},
+      {"date": "2025-04-12", "revenue": 5480.00, "orders": 53},
+      {"date": "2025-04-13", "revenue": 4960.00, "orders": 48},
+      {"date": "2025-04-14", "revenue": 4020.00, "orders": 39},
+      {"date": "2025-04-15", "revenue": 4280.00, "orders": 42},
+      {"date": "2025-04-16", "revenue": 4550.00, "orders": 44},
+      {"date": "2025-04-17", "revenue": 4890.00, "orders": 47},
+      {"date": "2025-04-18", "revenue": 5230.00, "orders": 51},
+      {"date": "2025-04-19", "revenue": 5560.00, "orders": 54},
+      {"date": "2025-04-20", "revenue": 5890.00, "orders": 57},
+      {"date": "2025-04-21", "revenue": 5340.00, "orders": 52},
+      {"date": "2025-04-22", "revenue": 5670.00, "orders": 55}
+    ],
+    "customer_behavior": {
+      "peak_hours": ["10:00-12:00", "20:00-22:00"],
+      "peak_days": ["Saturday", "Sunday"],
+      "avg_session_duration_minutes": 8.5,
+      "cart_abandonment_rate": 68.5,
+      "repeat_purchase_rate": 35.2,
+      "top_referral_sources": ["Google Search", "Social Media", "Direct", "Email"],
+      "customer_segments": [
+        {"segment": "VIP (Diamond/Platinum)", "count": 156, "avg_order_value": 185.50, "retention_rate": 92.3},
+        {"segment": "Regular (Gold/Silver)", "count": 892, "avg_order_value": 98.70, "retention_rate": 67.8},
+        {"segment": "New Customers", "count": 199, "avg_order_value": 65.30, "retention_rate": 42.1}
+      ]
+    },
+    "insights": [
+      "Wireless Earbuds Pro shows strongest growth at 18.5%, consider increasing inventory",
+      "Southeast Asia market growing fastest at 22.1%, recommend targeted marketing campaigns",
+      "Yoga Mat has highest growth rate (25.3%) driven by seasonal fitness trend",
+      "Cart abandonment rate (68.5%) is above industry average, recommend checkout optimization",
+      "VIP customers contribute 45% of revenue with only 12.5% of customer base",
+      "Weekend traffic is 35% higher than weekdays, ensure adequate support coverage"
+    ]
+  }
+}

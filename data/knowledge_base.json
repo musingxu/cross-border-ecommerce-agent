@@ -1,0 +1,166 @@
+{
+  "knowledge_base": [
+    {
+      "id": "KB001",
+      "category": "shipping_policy",
+      "question_patterns": [
+        "How long does shipping take?",
+        "When will I receive my order?",
+        "What are the shipping options?",
+        "Do you offer free shipping?",
+        "配送需要多长时间？",
+        "什么时候能收到货？",
+        "配送オプションは何ですか？",
+        "¿Cuánto tiempo tarda el envío?",
+        "배송은 얼마나 걸리나요?"
+      ],
+      "answer_en": "We offer Standard (7-15 business days) and Express (3-5 business days) shipping. Free shipping is available on orders over $25 for most destinations. Delivery times vary by region: US 3-5 days, EU 7-12 days, Asia 7-15 days, Other 15-25 days.",
+      "answer_zh": "我们提供标准配送（7-15个工作日）和加急配送（3-5个工作日）。订单满25美元即可享受免费配送。各区域配送时间：美国3-5天，欧洲7-12天，亚洲7-15天，其他地区15-25天。",
+      "metadata": {
+        "priority": "high",
+        "last_updated": "2025-04-01T00:00:00Z",
+        "related_categories": ["shipping", "delivery", "logistics"]
+      }
+    },
+    {
+      "id": "KB002",
+      "category": "return_policy",
+      "question_patterns": [
+        "What is your return policy?",
+        "How do I return an item?",
+        "Can I get a refund?",
+        "退货政策是什么？",
+        "如何退货？",
+        "¿Cuál es su política de devolución?",
+        "반품 정책이 어떻게 되나요?"
+      ],
+      "answer_en": "We accept returns within 30 days of delivery for most items. Items must be unused and in original packaging. Electronics have a 30-day return window with full refund. Home & Garden items have a 15-day return window. Refunds are processed within 5-7 business days after we receive the returned item.",
+      "answer_zh": "大多数商品支持收货后30天内退货。商品必须未使用且保持原包装。电子产品30天内可全额退款，家居类商品15天内退货。退款将在收到退货商品后5-7个工作日内处理。",
+      "metadata": {
+        "priority": "high",
+        "last_updated": "2025-03-15T00:00:00Z",
+        "related_categories": ["returns", "refunds", "exchange"]
+      }
+    },
+    {
+      "id": "KB003",
+      "category": "payment",
+      "question_patterns": [
+        "What payment methods do you accept?",
+        "Can I pay with PayPal?",
+        "Do you accept credit cards?",
+        "支持哪些支付方式？",
+        "可以用PayPal支付吗？",
+        "¿Qué métodos de pago aceptan?",
+        "어떤 결제 수단을 사용할 수 있나요?"
+      ],
+      "answer_en": "We accept Visa, MasterCard, American Express, PayPal, Apple Pay, Google Pay, and bank transfers. All transactions are secured with SSL encryption. We support multi-currency payments with automatic conversion.",
+      "answer_zh": "我们接受Visa、MasterCard、American Express信用卡、PayPal、Apple Pay、Google Pay和银行转账。所有交易均采用SSL加密保护。支持多币种支付，自动汇率转换。",
+      "metadata": {
+        "priority": "medium",
+        "last_updated": "2025-02-20T00:00:00Z",
+        "related_categories": ["payment", "billing", "currency"]
+      }
+    },
+    {
+      "id": "KB004",
+      "category": "order_modification",
+      "question_patterns": [
+        "Can I change my order?",
+        "How to modify shipping address?",
+        "Can I cancel my order?",
+        "可以修改订单吗？",
+        "如何更改收货地址？",
+        "¿Puedo cambiar mi pedido?",
+        "주문을 수정할 수 있나요?"
+      ],
+      "answer_en": "Orders can be modified or cancelled within 1 hour of placement. After that, address changes may be possible if the order hasn't shipped. Contact our support team immediately for any changes. Once shipped, modifications are no longer possible.",
+      "answer_zh": "下单后1小时内可以修改或取消订单。发货前可能可以更改收货地址，请立即联系客服团队。一旦发货，将无法修改订单。",
+      "metadata": {
+        "priority": "high",
+        "last_updated": "2025-03-01T00:00:00Z",
+        "related_categories": ["orders", "modification", "cancellation"]
+      }
+    },
+    {
+      "id": "KB005",
+      "category": "product_warranty",
+      "question_patterns": [
+        "What is the warranty policy?",
+        "How long is the warranty?",
+        "Does warranty cover water damage?",
+        "保修政策是什么？",
+        "保修期多长？",
+        "¿Cuál es la política de garantía?",
+        "보증 정책은 어떻게 되나요?"
+      ],
+      "answer_en": "Warranty periods vary by product category: Electronics (12-18 months), Home & Garden (6-12 months), Sports & Fitness (12 months). Warranty covers manufacturing defects only. Damage from misuse, water exposure beyond rated specs, or unauthorized repairs is not covered.",
+      "answer_zh": "保修期因产品类别而异：电子产品12-18个月，家居类6-12个月，运动健身类12个月。保修仅覆盖制造缺陷。因误用、超出规格的进水或未经授权的维修造成的损坏不在保修范围内。",
+      "metadata": {
+        "priority": "medium",
+        "last_updated": "2025-01-10T00:00:00Z",
+        "related_categories": ["warranty", "product_support", "repair"]
+      }
+    },
+    {
+      "id": "KB006",
+      "category": "customs_duties",
+      "question_patterns": [
+        "Do I need to pay customs duties?",
+        "Who pays import taxes?",
+        "Will there be additional fees?",
+        "需要交关税吗？",
+        "谁来支付进口税？",
+        "¿Necesito pagar derechos de aduana?",
+        "관세를 내야 하나요?"
+      ],
+      "answer_en": "For orders shipped to the US, EU, and most Asian countries, customs duties are included in the product price (DDP). For other regions, the buyer is responsible for any import duties or taxes. We provide accurate customs declarations to minimize potential charges.",
+      "answer_zh": "发往美国、欧盟和大多数亚洲国家的订单，关税已包含在商品价格中（DDP）。其他地区的买家需自行承担进口关税或税费。我们提供准确的报关信息以尽量减少额外费用。",
+      "metadata": {
+        "priority": "high",
+        "last_updated": "2025-04-10T00:00:00Z",
+        "related_categories": ["customs", "taxes", "import", "shipping"]
+      }
+    },
+    {
+      "id": "KB007",
+      "category": "account_security",
+      "question_patterns": [
+        "How do I reset my password?",
+        "Is my data secure?",
+        "How to enable two-factor authentication?",
+        "如何重置密码？",
+        "我的数据安全吗？",
+        "¿Cómo restablezco mi contraseña?",
+        "비밀번호를 어떻게 재설정하나요?"
+      ],
+      "answer_en": "You can reset your password via email or SMS verification. We use AES-256 encryption for all personal data. Two-factor authentication (2FA) is available and recommended for all accounts. We never share your data with third parties.",
+      "answer_zh": "您可以通过邮箱或短信验证重置密码。所有个人数据均采用AES-256加密存储。所有账户均可启用双因素认证（2FA），强烈建议开启。我们绝不会与第三方共享您的数据。",
+      "metadata": {
+        "priority": "medium",
+        "last_updated": "2025-02-28T00:00:00Z",
+        "related_categories": ["account", "security", "privacy"]
+      }
+    },
+    {
+      "id": "KB008",
+      "category": "product_specifications",
+      "question_patterns": [
+        "What are the specifications?",
+        "Is this product compatible with my device?",
+        "What materials is this made of?",
+        "产品规格是什么？",
+        "这个产品兼容我的设备吗？",
+        "¿Cuáles son las especificaciones?",
+        "제품 사양이 어떻게 되나요?"
+      ],
+      "answer_en": "Detailed specifications are available on each product page. For compatibility questions, please provide your device model and we'll verify. Our products follow international standards (CE, FCC, RoHS certified). Contact support for specific technical questions.",
+      "answer_zh": "每个产品页面都有详细的规格参数。如需确认兼容性，请提供您的设备型号，我们将为您核实。我们的产品均符合国际标准（CE、FCC、RoHS认证）。如有具体技术问题，请联系客服。",
+      "metadata": {
+        "priority": "low",
+        "last_updated": "2025-04-15T00:00:00Z",
+        "related_categories": ["products", "specifications", "compatibility"]
+      }
+    }
+  ]
+}
